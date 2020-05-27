@@ -11,6 +11,16 @@ To set up the webhook, go to the settings page of your repository in the GitHub 
 Webhooks require a couple of configuration options before you can use them. We'll go through each of these settings next.
 Payload URL
 
+Content Type
+
+Webhooks can be delivered using two different content types:
+
+    The application/json content type delivers the JSON payload directly as the body of the POST request.
+    The application/x-www-form-urlencoded content type sends the JSON payload as a form parameter, called payload.
+
+
+
+
 The payload URL is the URL of the server that will receive the webhook POST requests.
 
 Each event type has a specific payload format. That payload contains information about the event that triggered the webhook.
